@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660118895542",
+    "project_id": "american-panda",
+    "storage_bucket": "american-panda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660118895542:android:5556fcb0e10741f75b9f17",
+        "android_client_info": {
+          "package_name": "com.americanpanda.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdk8JhP-BpcFNjFcztCaIs-dK364CIWtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
